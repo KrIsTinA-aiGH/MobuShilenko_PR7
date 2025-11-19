@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+   <androidx.constraintlayout.widget.ConstraintLayout
+       android:id="@+id/main"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       tools:context=".MainActivity">
+
+      <TextView
+          android:id="@+id/textView"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="80dp"
+          android:layout_marginEnd="12dp"
+          android:fontFamily="@font/redrose"
+          android:text="@string/registration"
+          android:textColor="@color/blue_dark"
+          android:textStyle="bold"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <ImageView
+          android:id="@+id/imageView3"
+          android:layout_width="16dp"
+          android:layout_height="16dp"
+          android:layout_marginEnd="12dp"
+          android:contentDescription="@string/close_icon_desc"
+          app:layout_constraintBottom_toBottomOf="@+id/textView"
+          app:layout_constraintEnd_toStartOf="@+id/textView"
+          app:layout_constraintTop_toTopOf="@+id/textView"
+          app:layout_constraintVertical_bias="1.0"
+          app:srcCompat="@drawable/free_icon_circle_with_x_19025376" />
+
+      <TextView
+          android:id="@+id/textView2"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="44dp"
+          android:layout_marginEnd="16dp"
+          android:fontFamily="@font/redrose"
+          android:text="@string/login"
+          android:textColor="@color/primary_color"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+      <ImageView
+          android:id="@+id/imageView5"
+          android:layout_width="15dp"
+          android:layout_height="15dp"
+          android:layout_marginEnd="8dp"
+          android:contentDescription="@string/user_icon_desc"
+          app:layout_constraintBottom_toBottomOf="@+id/textView2"
+          app:layout_constraintEnd_toStartOf="@+id/textView2"
+          app:layout_constraintTop_toTopOf="@+id/textView2"
+          app:srcCompat="@drawable/free_icon_user_1946429" />
+
+
+      <!-- Иконка вопроса -->
+
+      <TextView
+          android:id="@+id/textView3"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="112dp"
+          android:layout_marginEnd="8dp"
+          android:fontFamily="@font/redrose"
+          android:text="@string/help"
+          android:textColor="@color/blue_medium"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <ImageView
+          android:id="@+id/imageView4"
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+          android:layout_marginEnd="24dp"
+          android:contentDescription="@string/help_icon_desc"
+          app:layout_constraintBottom_toBottomOf="@+id/textView3"
+          app:layout_constraintEnd_toStartOf="@+id/textView3"
+          app:layout_constraintTop_toTopOf="@+id/textView3"
+          app:layout_constraintVertical_bias="1.0"
+          app:srcCompat="@drawable/free_icon_question_mark_circle_8017770" />
+
+      <!-- Основное изображение -->
+
+      <!-- Имя -->
+
+      <ImageView
+          android:id="@+id/imageView"
+          android:layout_width="197dp"
+          android:layout_height="180dp"
+          android:contentDescription="@string/main_image_desc"
+          app:srcCompat="@drawable/____12__2_5________2"
+          tools:layout_editor_absoluteX="6dp"
+          tools:layout_editor_absoluteY="46dp"
+          tools:ignore="MissingConstraints" />
+
+      <EditText
+          android:id="@+id/editTextText4"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="24dp"
+          android:layout_marginTop="148dp"
+          android:layout_marginEnd="24dp"
+          android:autofillHints="name"
+          android:ems="10"
+          android:fontFamily="@font/redrose"
+          android:hint="@string/enter_first_name"
+          android:inputType="text"
+          android:textColor="@color/blue_dark"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+      <!-- Фамилия -->
+      <EditText
+          android:id="@+id/editTextText2"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="24dp"
+          android:layout_marginTop="28dp"
+          android:layout_marginEnd="24dp"
+          android:autofillHints="familyName"
+          android:ems="10"
+          android:fontFamily="@font/redrose"
+          android:hint="@string/enter_last_name"
+          android:inputType="text"
+          android:textColor="@color/blue_dark"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/editTextText4" />
+
+      <!-- Телефон -->
+      <EditText
+          android:id="@+id/editTextText3"
+          android:layout_width="0dp"
+          android:layout_height="56dp"
+          android:layout_marginStart="24dp"
+          android:layout_marginTop="32dp"
+          android:layout_marginEnd="24dp"
+          android:autofillHints="phone"
+          android:ems="10"
+          android:fontFamily="@font/redrose"
+          android:hint="@string/enter_phone_number"
+          android:inputType="phone"
+          android:minHeight="48dp"
+          android:textColor="@color/blue_dark"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/editTextText2" />
+
+      <!-- Кнопка регистрации -->
+
+      <!-- Чекбокс согласия -->
+      <Button
+          android:id="@+id/button"
+          android:layout_width="0dp"
+          android:layout_height="56dp"
+          android:layout_marginStart="24dp"
+          android:layout_marginTop="40dp"
+          android:layout_marginEnd="24dp"
+          android:backgroundTint="@color/pink_light"
+          android:fontFamily="@font/redrose"
+          android:minHeight="48dp"
+          android:text="@string/register"
+          android:textColor="@color/secondary_color"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintHorizontal_bias="0.0"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/editTextText3" />
+
+      <CheckBox
+          android:id="@+id/checkBox"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="24dp"
+          android:layout_marginTop="16dp"
+          android:layout_marginEnd="24dp"
+          android:layout_marginBottom="24dp"
+          android:buttonTint="@color/pink_dark"
+          android:fontFamily="@font/redrose"
+          android:text="@string/agree_terms"
+          android:textColor="@color/blue_dark"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@+id/button" />
+
+   </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

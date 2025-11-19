@@ -1,0 +1,51 @@
+<resources>
+    <!-- Существующие строки -->
+    <string name="help">Помощь</string>
+    <string name="registration">Регистрация</string>
+    <string name="login">Вход</string>
+    <string name="enter_first_name">Введите ваше имя</string>
+    <string name="enter_last_name">Введите вашу фамилию</string>
+    <string name="enter_phone_number">Введите ваш контактный номер</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="agree_terms">Согласен(-а) с условиями использования и политикой конфиденциальности</string>
+
+    <!-- Описания для accessibility -->
+    <string name="help_icon_desc">Иконка помощи</string>
+    <string name="close_icon_desc">Закрыть</string>
+    <string name="user_icon_desc">Иконка пользователя</string>
+    <string name="main_image_desc">Основное изображение</string>
+
+    <string name="welcome_message">Приветствуем в нашем приложении</string>
+    <string name="user_name">Иван,</string>
+    <string name="apps_title">Приложения</string>
+    <string name="detailed_info">Подробная информация</string>
+    <string name="moscow">Москва</string>
+    <string name="spb">Санкт-Петербург</string>
+    <string name="novosibirsk">Новосибирск</string>
+    <string name="vladivostok">Владивосток</string>
+    <string name="click">Клик</string>
+    <string name="search_hint">Поиск...</string>
+    <string name="avatar">Аватар пользователя</string>
+    <string name="icon_profile">Профиль</string>
+    <string name="icon_help">Помощь</string>
+    <string name="card_image">Изображение карточки</string>
+    <string name="main_image">Основное изображение</string>
+
+    <string name="robert_fox">Robert Fox</string>
+    <string name="albert_flores">Albert Flores</string>
+    <string name="jenny_wilson">Jenny Wilson</string>
+    <string name="cameron_williamson">Cameron Williamson</string>
+    <string name="annette_black">Annette Black</string>
+    <string name="kathryn_murphy">Kathryn Murphy</string>
+    <string name="kristin_watson">Kristin Watson</string>
+    <string name="leslie_alexander">Leslie Alexander</string>
+    <string name="user_avatar">User avatar</string>
+
+    <string name="app_name">MobuShilenko PR7</string>
+
+    <string name="next">Далее</string>
+    <string name="previous">Назад</string>
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</string>
+    <string name="first_fragment_label">Первый фрагмент</string>
+    <string name="second_fragment_label">Второй фрагмент</string>
+</resources>
