@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Светлая тема -->
     <color name="primary_color">#29B6F6</color>
     <color name="blue_light">#B3E5FC</color>
     <color name="blue_medium">#4FC3F7</color>
@@ -10,8 +11,6 @@
     <color name="pink_medium">#EC407A</color>
     <color name="pink_dark">#C2185B</color>
 
-    <color name="user_item_background">#E3F2FD</color>
+    <color name="user_item_background">#FFFFFF</color>
     <color name="user_name_text">#000000</color>
-
-
 </resources>

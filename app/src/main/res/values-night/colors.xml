@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Тёмная тема -->
+    <color name="primary_color">#01579B</color>
+    <color name="blue_light">#0277BD</color>
+    <color name="blue_medium">#0288D1</color>
+    <color name="blue_dark">#29B6F6</color>
+
+    <color name="secondary_color">#AD1457</color>
+    <color name="pink_light">#C2185B</color>
+    <color name="pink_medium">#D81B60</color>
+    <color name="pink_dark">#EC407A</color>
+
+    <color name="user_item_background">#121212</color>
+    <color name="user_name_text">#FFFFFF</color>
+</resources>
